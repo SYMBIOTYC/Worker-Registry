@@ -34,3 +34,20 @@ Production registration must use authenticated, short-lived identities. New work
 - [Ubuntu 24.04 and Debian 12 worker baseline](docs/ubuntu-worker-baseline.md)
 - [Artifact transfer and receipts](docs/artifact-transfer.md)
 - [Runtime acceptance criteria](docs/acceptance-criteria.md)
+
+## SYMBIOTYC Cloud — Documentation & Integration
+
+### Canonical Documentation
+- [Public API Wiki](https://github.com/SYMBIOTYC/CLOUD)
+- [Public Site](https://symbiotyc.github.io/CLOUD/) — target URL; live publication not verified — target URL; live publication not verified
+
+### Component Documentation
+- Sector: Compute Infrastructure / Worker Registry
+- [Sector Wiki] (private Cloud Wiki; access-controlled)
+- [Component Wiki] (private Cloud Wiki; access-controlled)
+
+### Ownership
+- Platform architecture: private Cloud Wiki
+- Public API contracts and catalogs: SYMBIOTYC/CLOUD
+- Component implementation: this repository
+- Cross-project inventory and relationships: SYMBIOTYC/Ecosystem-Registry
