@@ -39,15 +39,15 @@ Production registration must use authenticated, short-lived identities. New work
 
 ### Canonical Documentation
 - [Public API Wiki](https://github.com/SYMBIOTYC/CLOUD)
-- [Public Site](https://symbiotyc.github.io/CLOUD/) — target URL; live publication not verified — target URL; live publication not verified
+- [Public Site](https://symbiotyc.github.io/CLOUD/) — target URL; live publication not independently verified
 
 ### Component Documentation
-- Sector: Compute Infrastructure / Worker Registry
-- [Sector Wiki] (private Cloud Wiki; access-controlled)
-- [Component Wiki] (private Cloud Wiki; access-controlled)
+- [Public Component Catalog](https://github.com/SYMBIOTYC/CLOUD/blob/main/docs/component-catalog.md)
+- Worker Registry-specific public sector page: **UNMAPPED** — the verified public component catalog does not currently list Worker Registry as a separate component.
+- Remediation owner: SYMBIOTYC Compute Infrastructure documentation
+- Remediation: add a public-safe Worker Registry catalog entry or canonical sector page before marking this repository compliant.
 
 ### Ownership
-- Platform architecture: private Cloud Wiki
 - Public API contracts and catalogs: SYMBIOTYC/CLOUD
-- Component implementation: this repository
+- Component implementation and API contract: this repository
 - Cross-project inventory and relationships: SYMBIOTYC/Ecosystem-Registry
